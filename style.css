@@ -1,0 +1,299 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* =========================
+   HEADER & NAV
+========================= */
+header {
+  background: #0d47a1;
+  color: #fff;
+  padding: 18px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: #fff;
+  margin: 6px 10px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+  background: #0d47a1;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #000;
+}
+
+.whatsapp {
+  background: #25D366;
+}
+
+.whatsapp:hover {
+  background: #000;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  background: #e3f2fd;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #0d47a1;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section h2 {
+  color: #0d47a1;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   SERVICE BOX
+========================= */
+.service-box {
+  background: #ffffff;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.service-box h3 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #0d47a1;
+}
+
+/* =========================
+   PRICE LIST TOGGLE
+========================= */
+.price-box {
+  display: none;
+}
+
+#price-list:target {
+  display: block;
+}
+
+/* =========================
+   SUBHEADINGS
+========================= */
+.service-box h4 {
+  margin-top: 25px;
+  color: #0d47a1;
+  font-size: 19px;
+}
+
+/* =========================
+   LIST STYLES
+========================= */
+.service-box ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.service-box ul li {
+  padding: 6px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* =========================
+   IMAGE ROWS
+========================= */
+.image-row {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0 30px;
+  flex-wrap: wrap;
+}
+
+.image-row img {
+  width: 100%;
+  max-width: 200px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #e3f2fd;
+  background: #fafafa;
+}
+
+/* =========================
+   SERVICE ITEMS
+========================= */
+.service-item {
+  margin-bottom: 35px;
+}
+
+/* =========================
+   HIGHLIGHT BOX
+========================= */
+.highlight {
+  background: #e3f2fd;
+  padding: 14px;
+  margin-top: 15px;
+  border-left: 6px solid #0d47a1;
+  font-weight: 600;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+#about p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 17px;
+  color: #333;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+#contact p {
+  margin: 10px 0;
+  font-size: 17px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+
+  .image-row {
+    justify-content: center;
+  }
+
+  .image-row img {
+    max-width: 150px;
+    height: 100px;
+  }
+}
+/* CLICKABLE IMAGES */
+.image-row img {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-row img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* MODAL BACKGROUND */
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.9);
+  animation: fadeIn 0.4s ease;
+}
+
+/* MODAL IMAGE */
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 80%;
+  animation: zoomIn 0.4s ease;
+}
+
+/* CLOSE BUTTON */
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ANIMATIONS */
+@keyframes zoomIn {
+  from {transform: scale(0.7);}
+  to {transform: scale(1);}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
